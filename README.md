@@ -7,7 +7,7 @@ A scriptable **CLI + MCP** for the [Google Play Android Publisher API v3](https:
 Automate Android release workflows from your terminal, IDE, or CI — deploy builds, manage listings, reply to reviews, and operate monetization.
 
 <p align="center">
-  <img src="./images/hero.jpg" alt="Appeeky — CLI, MCP, and TypeScript SDK for the Google Play Android Publisher API" width="100%" />
+  <img src="./images/cover.gif" alt="Animated pixel-art valley at dawn: a puffin beside a Google Play sign deploys to the internal track, and the gps commands report back one by one." width="100%" />
 </p>
 
 | Package | Binaries | Role |

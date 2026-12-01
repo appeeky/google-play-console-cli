@@ -13,7 +13,7 @@ const repoSkills = join(repoRoot, "skills");
 const destSkills = join(root, "skills");
 const repoReadme = join(repoRoot, "README.md");
 const heroRaw =
-  "https://raw.githubusercontent.com/appeeky/google-play-store-cli/main/images/hero.jpg";
+  "https://raw.githubusercontent.com/appeeky/google-play-store-cli/main/images/cover.gif";
 
 function run(cmd, args) {
   const result = spawnSync(cmd, args, { cwd: root, stdio: "inherit", shell: process.platform === "win32" });
@@ -34,7 +34,7 @@ if (existsSync(repoSkills)) {
 
 if (existsSync(repoReadme)) {
   let readme = readFileSync(repoReadme, "utf8");
-  readme = readme.replaceAll("./images/hero.jpg", heroRaw);
+  readme = readme.replaceAll("./images/cover.gif", heroRaw);
   readme = readme.replaceAll("](./docs/", "](https://github.com/appeeky/google-play-store-cli/blob/main/docs/");
   readme = readme.replaceAll("](./CONTRIBUTING.md)", "](https://github.com/appeeky/google-play-store-cli/blob/main/CONTRIBUTING.md)");
   readme = readme.replaceAll("](./LICENSE)", "](https://github.com/appeeky/google-play-store-cli/blob/main/LICENSE)");
