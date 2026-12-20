@@ -14,7 +14,9 @@ export class UsersApi {
     return this.client.request(async () => {
       const res = await this.client.publisher.users.list({
         parent: `developers/${developerId}`,
-        pageSize: options.pageSize,
+        // Google rejects any other value: "Pagination is not currently
+        // available. The page_size parameter must be set to -1."
+        pageSize: options.pageSize ?? -1,
         pageToken: options.pageToken,
       });
       return {
